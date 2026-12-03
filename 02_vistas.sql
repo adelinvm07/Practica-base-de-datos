@@ -23,7 +23,7 @@ Create view vw_UnificacionContactosYServicios
 as
 Select CuentaId, NumeroCuenta, TipoCuenta, SaldoDisponible
 From CuentasBancarias
-where TipoCuenta = 'Ahorro'
+where TipoCuenta = 'Ahorros'
 
 UNION
 
